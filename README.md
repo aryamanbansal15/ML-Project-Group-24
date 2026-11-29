@@ -5,6 +5,9 @@
 
 AASTHA NAGARKOTI (2024013) : SUBMISSION1, notebook-3.ipynb,SUBMISSION5:Notebook 4 Updated — Spectral Residual Blend, Notebook 6 — Fisher Vector Audio Classification, NOTEBOOK 7
 
+PRANAV SETHI (2024425) : Submission 3 (`SUBMISSIONS/Submission 3.ipynb`), Submission 8 (`SUBMISSIONS/submission 8.ipynb`), Submission 9 (`SUBMISSIONS/submission 9.ipynb`), Submission 10 (`SUBMISSIONS/submission 10.ipynb`), Submission 13 (`Step1_HPSS_MKL_DebiasedEM.ipynb`), Submission 14 (`SUBMISSIONS/notebook-score0-883.ipynb`, `Step2B_Train_SaveArtifacts.ipynb`, `Step2B_Inference_Only.ipynb`)
+
+
 ## Project Overview
 
 This project is based on Problem Statement 4 of the Machine Learning course project, *Listening Past the Noise*.
