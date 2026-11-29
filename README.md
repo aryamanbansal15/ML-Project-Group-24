@@ -12,7 +12,14 @@ ASHWINI BHAGAT (2024137) :
 - **Unchecked Data Filtering, Short-Window Fisher/VLAD & Modulation (`notebook3cb95cbbfb (2).ipynb`):** Expanded to `319`-dim `Frich` + 2-scale Mel BoAW/VLAD/Fisher vectors, integrated the `4,984` unchecked clips via Stage-1 teacher-agreement filtering, and added a `468`-dim Acoustic Modulation RBF SVM (`+0.01022` / `+0.00887` paired raw gains across Seeds 42 & 913), lifting local CV to **`~0.8394`** MAP@3.
 - **Multi-Kernel Learning, CQT-Fisher, Dual-Teacher EM & Calibrated Stacking (`notebooked58be53fd.ipynb`):** Engineered activity-masked 3-scale Mel + orthogonal 60-bin CQT-Fisher + `515`-dim Mel-HPSS `Frich_v2_fast` + `540`-dim `Modulation_v2`, implemented Dual-Teacher EM cleaning/relabeling (`4,889` kept, `37` relabeled), built a 6-view Fused Multi-Kernel SVM (`0.8324` alone) inside an 11-model diverse stack (`LightGBM`, `PCA-XGBoost`, `LDA`, `PCA-LogReg`, SVMs) with 10-fold OOF log-linear calibration and 4-core parallelization, reaching **`0.8430`** plain OOF MAP@3 (**`0.8619`** combined CV, `41/41` classes predicted) under strict classical-ML rules.
 
+# Aryaman Bansal - 2024117
 
+- Developed a semi-supervised 41-class audio classification pipeline using verified and unchecked training recordings.
+- Extracted rich spectral and temporal audio features, including MFCCs, chroma, spectral contrast, onset features, and acoustic modulation.
+- Implemented short-window feature representations, Bag-of-Audio-Words, and Fisher vector encoding.
+- Experimented with multiple classical ML models, including SVM, Random Forest, Extra Trees, Gradient Boosting, and LDA.
+- Enhanced predictions using HPSS, soft pseudo-label weighting, probability calibration, and class-prior correction.
+- Used stratified cross-validation, ensemble selection, and MAP@3 optimization to improve classification performance.
 ## Project Overview
 
 This project is based on Problem Statement 4 of the Machine Learning course project, *Listening Past the Noise*.
