@@ -7,6 +7,11 @@ AASTHA NAGARKOTI (2024013) : SUBMISSION1, notebook-3.ipynb,SUBMISSION5:Notebook 
 
 PRANAV SETHI (2024425) : Submission 3 (`SUBMISSIONS/Submission 3.ipynb`), Submission 8 (`SUBMISSIONS/submission 8.ipynb`), Submission 9 (`SUBMISSIONS/submission 9.ipynb`), Submission 10 (`SUBMISSIONS/submission 10.ipynb`), Submission 13 (`Step1_HPSS_MKL_DebiasedEM.ipynb`), Submission 14 (`SUBMISSIONS/notebook-score0-883.ipynb`, `Step2B_Train_SaveArtifacts.ipynb`, `Step2B_Inference_Only.ipynb`)
 
+ASHWINI BHAGAT (2024137) : 
+- **Baseline, Feature Selection & SVM Optimization (`svm-optimisation (2).ipynb`):** Built the verified-only 5-fold CV pipeline (`620` verified clips, `41` classes), proved Spectral Contrast (`75 → 89` dims) improved RBF SVM CV (`0.6707 → 0.6909`), tuned RBF SVM across 3 seeds (`C=20, gamma=0.005618`, `0.6847 → 0.6950`), and delivered a 4-model ensemble (`40% SVM, 10% LR, 30% RF, 20% ET`) reaching **`0.7209`** 3-seed mean OOF MAP@3.
+- **Unchecked Data Filtering, Short-Window Fisher/VLAD & Modulation (`notebook3cb95cbbfb (2).ipynb`):** Expanded to `319`-dim `Frich` + 2-scale Mel BoAW/VLAD/Fisher vectors, integrated the `4,984` unchecked clips via Stage-1 teacher-agreement filtering, and added a `468`-dim Acoustic Modulation RBF SVM (`+0.01022` / `+0.00887` paired raw gains across Seeds 42 & 913), lifting local CV to **`~0.8394`** MAP@3.
+- **Multi-Kernel Learning, CQT-Fisher, Dual-Teacher EM & Calibrated Stacking (`notebooked58be53fd.ipynb`):** Engineered activity-masked 3-scale Mel + orthogonal 60-bin CQT-Fisher + `515`-dim Mel-HPSS `Frich_v2_fast` + `540`-dim `Modulation_v2`, implemented Dual-Teacher EM cleaning/relabeling (`4,889` kept, `37` relabeled), built a 6-view Fused Multi-Kernel SVM (`0.8324` alone) inside an 11-model diverse stack (`LightGBM`, `PCA-XGBoost`, `LDA`, `PCA-LogReg`, SVMs) with 10-fold OOF log-linear calibration and 4-core parallelization, reaching **`0.8430`** plain OOF MAP@3 (**`0.8619`** combined CV, `41/41` classes predicted) under strict classical-ML rules.
+
 
 ## Project Overview
 
